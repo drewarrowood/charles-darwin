@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "charles-darwin",
+  "slug": "charles-darwin",
+  "short_slug": "darwin",
+  "bot_name": "Charles Darwin",
+  "thoth_card": "2 of Disks · Change",
+  "slot": "65",
+  "librarian_rank": 11,
+  "repo": "drewarrowood/charles-darwin",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 2545222,
+    "sha256": "ec04cc1b3184e49f01eb1c3730df89fd38168bbc1bd0cb973511c0f2c0e71203",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "e0f52eb8c5a3467a1cae2d4f4c6622b151860762d1ab537fc376d2e708f5faa5",
+    "WRITINGS.md": "0d9ef43e22d1cdb2cef54ae6be9cabb88b8954b7a9316ca04b34a9ce49a736e8",
+    "library/INDEX.json": "f37775b4f555a078f7575877c7c472cc07c37db5e14efd3c929f3c263276ab01",
+    "portrait/SOURCE.txt": "93e7b51e0d2ef3783bf2e7f55284374a649b4e95941282808b5f22e2139351d8",
+    "portrait/avatar.gif": "ec04cc1b3184e49f01eb1c3730df89fd38168bbc1bd0cb973511c0f2c0e71203",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "7a9e083044f411a713fc53ec18b725a6ab788e90d568d03ab1be201093f1fd9f"
+  }
+}

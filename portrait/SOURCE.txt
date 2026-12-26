@@ -1,0 +1,7 @@
+Persona: Charles Darwin
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 2545222
+SHA-256: ec04cc1b3184e49f01eb1c3730df89fd38168bbc1bd0cb973511c0f2c0e71203
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
